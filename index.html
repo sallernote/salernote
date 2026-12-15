@@ -1,0 +1,202 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F4F1EA" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>샐러노트 · 상품 링크 모음</title>
+  <style>
+    :root {
+      --bg: #F4F1EA;
+      --surface: #EAE5DB;
+      --card: #FAF8F3;
+      --ink: #141414;
+      --muted: #56524A;
+      --rule: #D4CEC2;
+      --accent: #C47B5A;
+      --accent-dark: #A56142;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100dvh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 18px 16px 48px;
+    }
+    .disclosure {
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 22px;
+      word-break: keep-all;
+    }
+    header {
+      text-align: left;
+      padding-bottom: 18px;
+      border-bottom: 1.5px solid var(--rule);
+      margin-bottom: 22px;
+    }
+    .brand {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .post-card {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      padding: 18px 16px;
+      margin-bottom: 16px;
+    }
+    .post-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+    .post-badge {
+      display: inline-block;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+    .post-date {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .post-title {
+      margin: 0 0 14px;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.35;
+      word-break: keep-all;
+    }
+    .item-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .item-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 52px;
+      padding: 12px 14px;
+      background: var(--bg);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      transition: background-color 0.12s ease, border-color 0.12s ease, transform 0.08s ease;
+    }
+    .item-btn:active {
+      transform: scale(0.99);
+      background: var(--surface);
+      border-color: var(--accent);
+    }
+    @media (hover: hover) {
+      .item-btn:hover {
+        background: var(--surface);
+        border-color: var(--accent);
+      }
+    }
+    .item-num {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--accent);
+      color: #FAF8F3;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .item-name {
+      flex: 1 1 auto;
+      word-break: keep-all;
+    }
+    .item-arrow {
+      flex: 0 0 auto;
+      color: var(--accent-dark);
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .empty-card {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      padding: 28px 18px;
+      text-align: center;
+    }
+    .empty-title {
+      margin: 0 0 8px;
+      font-size: 17px;
+      font-weight: 700;
+    }
+    .empty-desc {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      word-break: keep-all;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      font-size: 12px;
+      color: var(--muted);
+      word-break: keep-all;
+    }
+    footer p { margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="disclosure" role="note">
+      이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </div>
+    <header>
+      <h1 class="brand">샐러노트</h1>
+      <p class="subtitle">게시된 생활 용품 큐레이션 링크 모음 (최신순)</p>
+    </header>
+    <div class="feed">
+      <section class="empty-card" aria-label="준비 중 안내">
+        <p class="empty-title">첫 번째 큐레이션이 곧 올라옵니다</p>
+        <p class="empty-desc">인스타그램 @oneluckdaily77(샐러노트)에 게시된 편의 상품 링크가 최신순으로 이곳에 정리됩니다.</p>
+      </section>
+    </div>
+    <footer>
+      <p>AI 작성 · 상품 상세 및 구성은 시점에 따라 변동될 수 있습니다.</p>
+      <p>업데이트: 2026-12-15 06:51 +09:00ST</p>
+    </footer>
+  </main>
+</body>
+</html>
